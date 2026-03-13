@@ -1,0 +1,238 @@
+@import url('https://fonts.cdnfonts.com/css/switzer');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    scroll-padding-top: 2em;
+    font-family: "Switzer Variable";
+}
+
+img {
+    width: 100%;
+}
+
+.container {
+    width: 100%;
+    max-width: 1070px;
+    margin: auto;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    background-color: white;
+    box-shadow: 0 1px 10px rgba(0, 0, 0, 0.1);
+    padding: 1.5em;
+    z-index: 200;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-logo {
+    background: linear-gradient(135deg, #abc123, #123abc);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 1.5em;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.cart-icon {
+    position: relative;
+    cursor: pointer;
+}
+
+.cart-counter {
+    position: absolute;
+    top: -10px;
+    right: -10px;
+    background-color: #abc123;
+    color: white;
+    border-radius: 50%;
+    padding: 0 2px;
+    font-size: 1em;
+}
+
+.products {
+    padding-bottom: 50px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, auto));
+    gap: 1em;
+    margin-top: 3em;
+}
+
+.product-card {
+    background-color: white;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.4);
+    padding: 1.5em;
+    border-radius: 8px;
+}
+
+.product-image {
+    object-fit: contain;
+    object-position: center;
+    border-radius: 5px;
+}
+
+.product-details h2 {
+    color: #123abc;
+    font-size: 1em;
+    font-weight: 900;
+    margin: 10px;
+}
+
+.product-details {
+    font-size: 0.9em;
+    color: #333;
+    margin: 10px;
+}
+
+.product-price {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 5px;
+}
+
+.product-price p {
+    color: #123abc;
+    font-weight: 600;
+}
+
+.add-to-cart {
+    background: linear-gradient(135deg, #abc123, #123abc);
+    padding: 8px;
+    border-radius: 50%;
+    color: white;
+}
+.footer-wrapper{
+    background: linear-gradient(135deg, #abc123, #123abc);
+    padding: 70px 10px;
+    display: flex;
+    justify-content: center;
+    margin-top:10px;
+}
+.footer-card{
+    width: 100%;
+    max-width: 1100px;
+    padding: 50px;
+    color: white;
+}
+.footer-top{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+}
+.footer-left h2{
+    font-size: 1.7em;
+    font-weight: 600;
+    line-height: 1.4;
+}
+.footer-subcribe h4{
+    margin-bottom: 3px;
+}
+.footer-subcribe{
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+.subscribe-box{
+    display: flex;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 30px;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+.subscribe-box input{
+    border: none;
+    padding: 12px 20px;
+    outline: none;
+    background: transparent;
+    color: white;
+    width: 220px;
+}
+.subscribe-box input::placeholder{
+    color: rgba(255, 255, 255, 0.6);
+}
+.subscribe-box button{
+    background-color: #abc123;
+    border-radius: 30px;
+    border: none;
+    padding: 12px 20px;
+    color: white;
+    cursor: pointer;
+    font-weight: 500;
+    transition: 0.3s;
+}
+.subscribe-box button:hover{
+    background: #0fb090;
+}
+.footer-middle{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+.footer-col{
+    font-size: 1em;
+    margin-bottom: 15px;
+    color: white;
+    letter-spacing: 1px;
+}
+.footer-col p,
+.footer-col li{
+    font-size: 1em;
+    color: white;
+    margin-bottom: 10px;
+    list-style: none;
+    cursor: pointer;
+}
+.footer-col ul{
+    padding: 0;
+}
+.social-icon{
+    margin-top: 10px;
+    display: flex;
+    gap: 10px;
+}
+.fa-brands{
+    width: 35px;
+    height: 35px;
+    background: rgba(255, 255, 255, 0.1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.fa-brands:hover{
+background: #14c9a6;
+}
+hr{
+    border: none;
+    height: 1px;
+    background: rgba(255, 255, 255, 0.2);
+    margin: 20px 0;
+    color: white;
+}
+.footer-bottom{
+    display: flex;
+    justify-content: space-between;
+    font-size: 1em;
+    color: white;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.footer-links span{
+    margin-left: 20px;
+    cursor: pointer;
+}
